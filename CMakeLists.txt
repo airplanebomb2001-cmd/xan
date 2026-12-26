@@ -13,6 +13,7 @@ FetchContent_MakeAvailable(JUCE)
 
 juce_add_plugin(BATZLAB
   COMPANY_NAME "XAN Audio"
+  BUNDLE_ID "com.xanaudio.batzlab"
   PLUGIN_MANUFACTURER_CODE XANA
   PLUGIN_CODE Batz
   FORMATS VST3
@@ -23,6 +24,8 @@ juce_add_plugin(BATZLAB
   IS_MIDI_EFFECT FALSE
   EDITOR_WANTS_KEYBOARD_FOCUS FALSE
   COPY_PLUGIN_AFTER_BUILD FALSE)
+
+juce_generate_juce_header(BATZLAB)
 
 target_sources(BATZLAB PRIVATE
   Source/PluginProcessor.cpp
